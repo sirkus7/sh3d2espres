@@ -277,7 +277,7 @@ def convert_model(input_path, output_path, epsilon):
         with open(output_path, 'w', encoding='utf-8') as f:
             
             # Write Floors Section
-            f.write("\n# FLOORS\n")
+            f.write("\n# === FLOORS ===\n")
             f.write("floors:\n")
             
             for floor in floors_data:
@@ -288,7 +288,7 @@ def convert_model(input_path, output_path, epsilon):
 
             # Write Nodes Section
             if nodes_data:
-                f.write("\n# NODES\n")
+                f.write("\n# === NODES ===\n")
                 yaml_str = yaml.dump({"nodes": nodes_data}, sort_keys=False, default_flow_style=None)
                 f.write(yaml_str)
         
